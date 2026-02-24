@@ -1,0 +1,13 @@
+{
+  "name": "codex-review-marketplace",
+  "owner": {
+    "name": "wabi1318"
+  },
+  "plugins": [
+    {
+      "name": "codex-review",
+      "source": "./plugins/codex-review",
+      "description": "Adds a /codex-review skill for reviewing plan files via Codex MCP"
+    }
+  ]
+}

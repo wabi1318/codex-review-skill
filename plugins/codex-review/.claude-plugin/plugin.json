@@ -1,0 +1,6 @@
+{
+  "name": "codex-review",
+  "description": "Review plan files via Codex MCP with Human-in-the-loop process",
+  "version": "1.0.0",
+  "author": { "name": "wabi1318" }
+}
